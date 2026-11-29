@@ -24,18 +24,25 @@ jobs:
         with:
           ref: main
 
-      - name: Generate streak stats
+      - name: Generate streak stats (dark)
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
           options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&background=0d1117&stroke=00ff99&ring=00ff99&fire=00ff99&dates=a9b1d6
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate streak stats (light)
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&background=ffffff&stroke=d0d7de&ring=0a7f52&fire=0a7f52&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0a7f52&sideLabels=59636e&dates=59636e
+          path: profile/streak-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit streak stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
+          git add profile/streak.svg profile/streak-light.svg
           git commit -m "Update streak stats [skip ci]" || exit 0
           git pull --rebase --autostash origin main --quiet
           git push

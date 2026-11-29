@@ -1,18 +1,18 @@
-```text
- _  _               __   __
-| || |_  _ _ _  __ _\ \ / /  ___ __
-| __ | || | ' \/ _` |\ V / || \ \ /
-|_||_|\_,_|_||_\__, |_\_/ \_,_/_\_\
-               |___/___|
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/hero-light.svg" />
+    <img src="./profile/hero-dark.svg" width="100%" alt="Hung_Vux — computer science student and systems builder" />
+  </picture>
+</p>
 
 <div align="center">
-
-**Hung_Vux** — computer science student & systems builder
 
 `arch linux` · `rust` · `c` · `python` · `jupyter` · `local-first`
 
 </div>
+
+#### Projects
 
 <table>
 <tr>
@@ -52,18 +52,18 @@ Discord Rich Presence from your active window
 <tr>
 <td width="50%" valign="top">
 
-**[air-pollution-analysis](https://github.com/doctor-cato/air-pollution-analysis)** *(contributor)*
+**[air-pollution-analysis](https://github.com/doctor-cato/air-pollution-analysis)**
 
-Time-series air pollution analysis — Hanoi
+Time-series air pollution analysis for Hanoi
 
 `jupyter`
 
 </td>
 <td width="50%" valign="top">
 
-**[web-application-development](https://github.com/doctor-cato/web-application-development)** *(contributor)*
+**[web-application-development](https://github.com/doctor-cato/web-application-development)**
 
-3HD2Kcinema — cinema booking web app
+3HD2Kcinema booking web app
 
 `html` · `js`
 
@@ -72,7 +72,7 @@ Time-series air pollution analysis — Hanoi
 <tr>
 <td colspan="2" valign="top">
 
-**[AI-NETWORK-ANOMALY-DETECTION-TRACEABILITY-MAIN](https://github.com/doctor-cato/AI-NETWORK-ANOMALY-DETECTION-TRACEABILITY-MAIN)** *(contributor)*
+**[ai-network-anomaly-detection](https://github.com/doctor-cato/AI-NETWORK-ANOMALY-DETECTION-TRACEABILITY-MAIN)**
 
 Network-flow anomaly detection and traceability research prototype
 
@@ -83,11 +83,23 @@ Network-flow anomaly detection and traceability research prototype
 </table>
 
 <details>
-<summary>streak</summary>
+<summary>activity</summary>
 
 <div align="center">
 
-![ViolaPeracia's contribution streak](./profile/streak.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/streak.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
+  <img src="./profile/streak.svg" alt="ViolaPeracia contribution streak" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake.svg" />
+  <img src="./profile/github-contribution-grid-snake-dark.svg" width="100%" alt="ViolaPeracia contribution snake graph" />
+</picture>
 
 </div>
 

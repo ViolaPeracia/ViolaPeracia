@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="280" viewBox="0 0 1200 280"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Hung_Vux — computer science student and systems builder</title>
+  <desc id="desc">Dark-theme profile header for Hung_Vux (ViolaPeracia), computer science student and systems builder working with Arch Linux, Rust, C, Python, Jupyter, and local-first tools.</desc>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <line x1="728" y1="40" x2="728" y2="240" stroke="#30363d" stroke-width="1"/>
+
+  <g id="identity-block" transform="translate(56 40)">
+    <text x="0" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="1.6" fill="#8b949e"><tspan fill="#00ff99">&gt;</tspan> VIOLAPERACIA // ARCH LINUX</text>
+
+    <text x="0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.2" fill="#e6edf3">Hung_Vux</text>
+
+    <text x="0" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#8b949e">Computer science student &amp; systems builder</text>
+
+    <rect x="0" y="160" width="48" height="2" rx="1" fill="#00ff99"/>
+
+    <text x="0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#8b949e">terminal tools · os utilities · local-first</text>
+  </g>
+
+  <g id="system-spec" transform="translate(768 40)">
+    <rect x="0" y="0" width="376" height="200" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <line x1="0" y1="40" x2="376" y2="40" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#8b949e">spec://hung_vux</text>
+    <circle cx="352" cy="20" r="4.5" fill="#00ff99"/>
+
+    <text x="20" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8b949e">os</text>
+    <text x="108" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="500" fill="#e6edf3">arch linux</text>
+
+    <text x="20" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8b949e">lang</text>
+    <text x="108" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="500" fill="#e6edf3">rust · c · python</text>
+
+    <text x="20" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8b949e">data</text>
+    <text x="108" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="500" fill="#e6edf3">jupyter</text>
+
+    <text x="20" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8b949e">bias</text>
+    <text x="108" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#00ff99">local-first</text>
+  </g>
+</svg>
