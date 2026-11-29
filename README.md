@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile/hero.svg" alt="Hung_Vux, systems builder" />
+<img src="./profile/hero.gif" width="100%" alt="Hung_Vux — systems builder and local-first software engineer" />
 
 **`arch linux` · `rust` · `go` · `c` · `python` · `typescript` · `dart` · `kotlin` · `c#`**
 
@@ -10,16 +10,20 @@ where the data never has to leave the machine.
 
 <br/>
 
-<a href="https://archlinux.org"><img src="https://img.shields.io/badge/arch--linux-1793d1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" height="20" /></a>
-<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" height="20" /></a>
-<a href="https://go.dev"><img src="https://img.shields.io/badge/go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" height="20" /></a>
-<a href="https://github.com/ViolaPeracia?tab=repositories"><img src="https://img.shields.io/badge/repos-ViolaPeracia-ff2e88?style=flat-square&logo=github" alt="Repositories" height="20" /></a>
+<a href="https://archlinux.org"><img src="https://img.shields.io/badge/arch--linux-1793d1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" height="22" /></a>
+<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" height="22" /></a>
+<a href="https://go.dev"><img src="https://img.shields.io/badge/go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" height="22" /></a>
+<a href="https://github.com/ViolaPeracia?tab=repositories"><img src="https://img.shields.io/badge/repos-ViolaPeracia-ff2e88?style=flat-square&logo=github" alt="Repositories" height="22" /></a>
+
+<br/><br/>
+
+<img src="./profile/showcase.svg" width="100%" alt="Flagship architectures: ZenLavaTerm Braille renderer, zenflow zero-allocation proxy, ZenSec Argon2id and AES-256-GCM encryption, and ZenYT lightweight Tauri v2 client" />
 
 </div>
 
-<img src="./profile/div-systems.svg" alt="" />
+<br/>
 
-## Systems &amp; Terminal
+<img src="./profile/div-systems.svg" width="100%" alt="01 — Systems and Terminal" />
 
 <table>
 <tr>
@@ -87,9 +91,9 @@ Windows and Linux.
 </tr>
 </table>
 
-<img src="./profile/div-security.svg" alt="" />
+<br/>
 
-## Security &amp; Crypto
+<img src="./profile/div-security.svg" width="100%" alt="02 — Security and Crypto" />
 
 <table>
 <tr>
@@ -115,9 +119,9 @@ Secure, lightweight CLI password store using the same primitives.
 </tr>
 </table>
 
-<img src="./profile/div-web.svg" alt="" />
+<br/>
 
-## Desktop &amp; Web
+<img src="./profile/div-web.svg" width="100%" alt="03 — Desktop and Web" />
 
 <table>
 <tr>
@@ -143,9 +147,9 @@ Solo project built to a ten-week software-engineering plan.
 </tr>
 </table>
 
-<img src="./profile/div-mobile.svg" alt="" />
+<br/>
 
-## Mobile &amp; Data
+<img src="./profile/div-mobile.svg" width="100%" alt="04 — Mobile and Data" />
 
 <table>
 <tr>
@@ -171,7 +175,7 @@ avoidance.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### <a href="https://github.com/ViolaPeracia/SocEnrMtr">SocEnrMtr</a>
 
@@ -180,13 +184,14 @@ Android app tracking social energy for introverts and extroverts.
 `kotlin`
 
 </td>
-<td width="50%" valign="top">
-
-</td>
 </tr>
 </table>
 
-## Contributor
+<br/>
+
+<img src="./profile/div-contrib.svg" width="100%" alt="05 — Contributor and Stack" />
+
+### Contributor
 
 <table>
 <tr>
@@ -225,7 +230,7 @@ risk scoring and traceability.
 </tr>
 </table>
 
-## Stack
+### Stack
 
 | Dimension | Tools |
 | :-- | :-- |
@@ -236,7 +241,11 @@ risk scoring and traceability.
 | **Systems** | `arch linux` · `windows` · `win32 api` · `cmake` |
 | **Automation** | `github actions` · `cron` · `svg pipelines` |
 
-## Activity
+<br/>
+
+<img src="./profile/div-activity.svg" width="100%" alt="06 — Activity and Principles" />
+
+### Activity
 
 <div align="center">
 
@@ -262,7 +271,7 @@ risk scoring and traceability.
 
 </div>
 
-## Principles
+### Principles
 
 ```text
 > understand before abstracting — master the low-level mechanics first
@@ -272,8 +281,10 @@ risk scoring and traceability.
 > tools amplify, understanding delivers — own every abstraction
 ```
 
+<br/>
+
 <div align="center">
 
-<img src="./profile/footer.svg" alt="" />
+<img src="./profile/footer.svg" width="100%" alt="Hung_Vux terminal sign-off: exit 0" />
 
 </div>

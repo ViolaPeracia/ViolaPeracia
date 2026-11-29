@@ -1,24 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" preserveAspectRatio="none" role="img" aria-label="section divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-labelledby="t-mob d-mob">
+  <title id="t-mob">Section 04 — Mobile and Data</title>
+  <desc id="d-mob">Dark maximalist section rail introducing Mobile and Offline-First Data applications in Flutter, Kotlin, and C#.</desc>
   <defs>
-    <pattern id="dash" width="12" height="3" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="4" height="3" fill="#ffd400" fill-opacity="0.35"/>
-    </pattern>
-    <filter id="grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="linear" slope="0.5"/>
-      </feComponentTransfer>
-    </filter>
+    <clipPath id="clip-mob"><rect x="0" y="0" width="1200" height="68" rx="10"/></clipPath>
   </defs>
-  <g>
-    <rect x="0" y="26.0" width="216" height="4" fill="#ffd400" fill-opacity="0.9"/>
-    <rect x="216" y="26.0" width="120" height="4" fill="#e6edf3" fill-opacity="0.85"/>
-    <rect x="336" y="26.0" width="72" height="4" fill="#00ff99" fill-opacity="0.9"/>
-    <rect x="408" y="26.0" width="192" height="4" fill="#ff2e88" fill-opacity="0.9"/>
-    <rect x="600" y="26.0" width="96" height="4" fill="#00d9ff" fill-opacity="0.9"/>
-    <rect x="696" y="26.0" width="264" height="4" fill="#e6edf3" fill-opacity="0.85"/>
+  <g clip-path="url(#clip-mob)">
+    <rect x="0" y="0" width="1200" height="68" fill="#0d1117"/>
+    <rect x="0" y="0" width="8" height="68" fill="#ffd400"/>
+    <!-- Device / database stack icon -->
+    <g transform="translate(28 19)" stroke="#ffd400" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="32" height="30" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="10" y="6" width="12" height="18" rx="2"/>
+      <circle cx="16" cy="20.5" r="1.2" fill="#ffd400" stroke="none"/>
+    </g>
+    <text x="76" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="800" fill="#ffd400" letter-spacing="1.5">04</text>
+    <text x="116" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#30363d">//</text>
+    <text x="156" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="800" fill="#e6edf3" letter-spacing="1.4">MOBILE &amp; DATA</text>
+    <line x1="420" y1="34" x2="836" y2="34" stroke="#21262d" stroke-width="2" stroke-dasharray="8 8"/>
+    <text x="1096" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#8b949e">FLUTTER · KOTLIN · C#</text>
+    <g transform="translate(1118 28)">
+      <rect x="0" y="0" width="26" height="12" rx="2" fill="#ffd400"/>
+      <rect x="30" y="0" width="14" height="12" rx="2" fill="#ff2e88"/>
+      <rect x="48" y="0" width="10" height="12" rx="2" fill="#00d9ff"/>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="66.5" rx="9.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
   </g>
-  <rect x="0" y="36.0" width="1200" height="3" fill="url(#dash)"/>
-  <rect x="0" y="0" width="1200" height="56" filter="url(#grain)" opacity="0.07"/>
 </svg>

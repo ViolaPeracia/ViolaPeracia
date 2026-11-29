@@ -1,32 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-label="end of page">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">End of Profile — Hung_Vux Terminal Exit Status</title>
+  <desc id="footer-desc">Dark terminal footer banner displaying HUNG_VUX@GITHUB:~$ exit 0 with four-color neon spectrum bar and local-first status metadata.</desc>
+
   <defs>
-    <pattern id="dots-f" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="2.4" fill="#00ff99"/>
+    <clipPath id="footer-clip">
+      <rect x="0" y="0" width="1200" height="148" rx="16"/>
+    </clipPath>
+    <pattern id="footer-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#00ff99" fill-opacity="0.18"/>
     </pattern>
-    <linearGradient id="up" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#00ff99" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#00ff99" stop-opacity="0"/>
+    <linearGradient id="footer-glow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#00ff99" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </linearGradient>
-    <filter id="grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="linear" slope="0.5"/>
-      </feComponentTransfer>
-    </filter>
   </defs>
 
-  <rect x="0" y="0" width="1200" height="190" fill="#0d1117"/>
-  <rect x="0" y="0" width="1200" height="190" fill="url(#dots-f)" fill-opacity="0.12"/>
-  <rect x="0" y="0" width="1200" height="190" fill="url(#up)"/>
-  <rect x="0" y="182" width="1200" height="8" fill="#00ff99"/>
-  <g transform="translate(0 182)">
-    <rect x="0" width="300" height="8" fill="#ff2e88"/>
-    <rect x="300" width="240" height="8" fill="#00d9ff"/>
-    <rect x="540" width="180" height="8" fill="#ffd400"/>
-    <rect x="720" width="480" height="8" fill="#00ff99"/>
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="1200" height="148" fill="#0d1117"/>
+    <rect x="0" y="0" width="1200" height="148" fill="url(#footer-dots)"/>
+    <rect x="0" y="0" width="1200" height="148" fill="url(#footer-glow)"/>
+
+    <!-- Corner coordinate brackets -->
+    <g stroke="#30363d" stroke-width="2" fill="none">
+      <path d="M22 36 L22 22 L36 22"/>
+      <path d="M1164 22 L1178 22 L1178 36"/>
+      <path d="M22 108 L22 122 L36 122"/>
+      <path d="M1164 122 L1178 122 L1178 108"/>
+    </g>
+
+    <!-- Side metadata -->
+    <text x="52" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#8b949e">LOCAL-FIRST</text>
+    <text x="1148" y="76" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#8b949e">ARCH · RUST · GO</text>
+
+    <!-- Center terminal sign-off -->
+    <text x="600" y="68" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="800" fill="#00ff99" letter-spacing="3">HUNG_VUX@GITHUB:~$</text>
+    <text x="600" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#ff2e88" letter-spacing="2">exit 0</text>
+
+    <!-- Bottom 4-color neon bar -->
+    <g transform="translate(0 139)">
+      <rect x="0" y="0" width="300" height="9" fill="#ff2e88"/>
+      <rect x="300" y="0" width="240" height="9" fill="#00d9ff"/>
+      <rect x="540" y="0" width="216" height="9" fill="#ffd400"/>
+      <rect x="756" y="0" width="444" height="9" fill="#00ff99"/>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="146.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
   </g>
-  <rect x="0" y="0" width="1200" height="190" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/>
-  <text x="600" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="40" font-weight="700" text-anchor="middle" fill="#00ff99" fill-opacity="0.92" letter-spacing="4.0">HUNG_VUX@GITHUB:~$</text>
-  <text x="600" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#ff2e88" fill-opacity="0.8" letter-spacing="2.0">exit 0</text>
 </svg>
